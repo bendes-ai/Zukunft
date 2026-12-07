@@ -1,0 +1,4 @@
+# Persönliche Daten bleiben auf dem eigenen Computer
+daten/*
+!daten/LIESMICH.md
+__pycache__/

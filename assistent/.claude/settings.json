@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 werkzeuge/assistent.py *)",
+      "WebSearch"
+    ],
+    "deny": [
+      "Bash(git push *)",
+      "Bash(rm *)",
+      "Read(./.env)",
+      "Read(~/.claude/channels/**)"
+    ]
+  }
+}
