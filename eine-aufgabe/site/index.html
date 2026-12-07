@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>7 Regeln, bevor dein KI-Bot eine Mail verschickt – Eine Aufgabe</title>
+<meta name="description" content="Sieben kurze Regeln mit Negativbeispielen: So bleibt dein KI-Bot bei einer Aufgabe und fragt dich, bevor er etwas verschickt.">
+<!-- Keine externen Schriften, Skripte, Tracker oder Cookies. Alles steht in dieser Datei. -->
+<style>
+  :root {
+    --text: #1f2421;
+    --muted: #5b625d;
+    --bg: #faf8f4;
+    --card: #ffffff;
+    --line: #e4e0d8;
+    --accent: #2f5d50;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --text: #e8e6e1;
+      --muted: #a9aca8;
+      --bg: #161816;
+      --card: #1e211f;
+      --line: #2e322f;
+      --accent: #8cc2b1;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    font-size: 1.0625rem;
+    line-height: 1.6;
+  }
+  main, footer { max-width: 40rem; margin: 0 auto; padding: 0 1.25rem; }
+  header { max-width: 40rem; margin: 0 auto; padding: 3rem 1.25rem 1rem; }
+  .marke { color: var(--muted); font-size: .9rem; letter-spacing: .04em; margin: 0 0 1.5rem; }
+  h1 { font-size: 1.75rem; line-height: 1.25; margin: 0 0 1rem; }
+  h2 { font-size: 1.125rem; margin: 0 0 .5rem; }
+  .regel {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: .75rem;
+    padding: 1.1rem 1.25rem;
+    margin: 0 0 1rem;
+  }
+  .regel p { margin: 0 0 .6rem; }
+  .regel p:last-child { margin: 0; }
+  .nein { color: var(--muted); }
+  .nein strong { color: var(--text); }
+  .hinweis { color: var(--muted); font-size: .95rem; }
+  form {
+    border-top: 1px solid var(--line);
+    margin: 2.5rem 0 0;
+    padding: 2rem 0 0;
+  }
+  label { display: block; font-weight: 600; margin: 0 0 .4rem; }
+  input[type="email"] {
+    width: 100%;
+    font: inherit;
+    padding: .7rem .8rem;
+    border: 1px solid var(--line);
+    border-radius: .5rem;
+    background: var(--card);
+    color: var(--text);
+  }
+  button {
+    margin-top: .9rem;
+    font: inherit;
+    font-weight: 600;
+    padding: .7rem 1.2rem;
+    border: 0;
+    border-radius: .5rem;
+    background: var(--accent);
+    color: var(--bg);
+    cursor: pointer;
+  }
+  a { color: var(--accent); }
+  :focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+  footer {
+    border-top: 1px solid var(--line);
+    margin-top: 3rem;
+    padding-top: 1.25rem;
+    padding-bottom: 3rem;
+    font-size: .9rem;
+    color: var(--muted);
+  }
+  footer a { margin-right: 1.25rem; }
+</style>
+</head>
+<body>
+
+<header>
+  <p class="marke">Eine Aufgabe</p>
+  <h1>7 Regeln, bevor dein KI-Bot eine Mail verschickt</h1>
+  <p>Ein KI-Bot ist schnell. Genau deshalb braucht er Grenzen, bevor er etwas in deinem Namen tut.
+  Diese sieben Regeln passen auf einen Zettel. Jede hat einen Satz und ein Beispiel, wie es schiefgeht.</p>
+</header>
+
+<main>
+
+  <section class="regel">
+    <h2>1. Eine Aufgabe</h2>
+    <p>Dein Bot bekommt genau eine Aufgabe, und erst wenn sie zuverlässig läuft, kommt die nächste dazu.</p>
+    <p class="nein"><strong>Negativbeispiel:</strong> Der Bot soll gleichzeitig Mails beantworten, Termine legen und Rechnungen sortieren, und am Ende weißt du nicht mehr, welcher Teil den Fehler gemacht hat.</p>
+  </section>
+
+  <section class="regel">
+    <h2>2. Ein Eingang: Telegram, nicht WhatsApp</h2>
+    <p>Alles, was der Bot tun soll, kommt über einen einzigen Eingang, und dafür nimmst du Telegram, weil es dort einen offiziellen, kostenlosen Weg für eigene Bots gibt.</p>
+    <p class="nein"><strong>Negativbeispiel:</strong> Aufträge kommen mal per WhatsApp über eine inoffizielle Bastellösung, mal per Mail, mal per SMS, und der Bot reagiert auf eine weitergeleitete Nachricht von jemand anderem.</p>
+  </section>
+
+  <section class="regel">
+    <h2>3. Das Modell schreibt nur einen Entwurf</h2>
+    <p>Das Sprachmodell formuliert einen Entwurf oder eine Liste, aber es verschickt, bucht und löscht nichts selbst.</p>
+    <p class="nein"><strong>Negativbeispiel:</strong> Du bittest um „eine kurze Absage an Herrn Müller“, und das Modell schickt sie sofort ab, an den falschen Müller.</p>
+  </section>
+
+  <section class="regel">
+    <h2>4. Freigabe vor Mail, Kalender, Löschen und Zahlung</h2>
+    <p>Bevor eine Mail rausgeht, ein Termin entsteht, etwas gelöscht oder bezahlt wird, fragt der Bot dich und wartet auf ein ausdrückliches JA.</p>
+    <p class="nein"><strong>Negativbeispiel:</strong> Der Bot „räumt dein Postfach auf“ und löscht 300 Mails, darunter die Kündigungsbestätigung, die du noch brauchst.</p>
+  </section>
+
+  <section class="regel">
+    <h2>5. Ausgabenlimit und Log</h2>
+    <p>Der Bot hat ein festes Ausgabenlimit beim Modellanbieter und schreibt jeden Schritt in ein Log, das du lesen kannst.</p>
+    <p class="nein"><strong>Negativbeispiel:</strong> Eine Schleife ruft das Modell die ganze Nacht auf, und du siehst es erst an der Rechnung, ohne nachvollziehen zu können, was passiert ist.</p>
+  </section>
+
+  <section class="regel">
+    <h2>6. Kein Bankzugriff, keine Kundenmail ohne OK, kein Instagram-Passwort, kein Geldversprechen</h2>
+    <p>Der Bot bekommt keinen Zugang zu deinem Bankkonto, schreibt keinem Kunden ohne dein OK, kennt kein Instagram-Passwort und verspricht niemandem Geld.</p>
+    <p class="nein"><strong>Negativbeispiel:</strong> Ein Tool will dein Instagram-Passwort „für die Automatisierung“, und der Bot verspricht Interessenten ein festes Monatseinkommen.</p>
+  </section>
+
+  <section class="regel">
+    <h2>7. Ein Knoten nach dem anderen</h2>
+    <p>Du baust den Ablauf Schritt für Schritt und testest jeden Knoten einzeln, bevor du den nächsten anschließt.</p>
+    <p class="nein"><strong>Negativbeispiel:</strong> Du importierst einen fertigen Workflow mit zwanzig Knoten, schaltest ihn sofort scharf und suchst dann stundenlang, warum er an Kunden schreibt.</p>
+  </section>
+
+  <p class="hinweis">Das hier ist eine Arbeitsanleitung. Sie ist keine Rechtsberatung, keine Steuerberatung und keine Zusage, dass du damit etwas verdienst.<br>Stand: 8. Dezember 2026</p>
+
+  <!-- [MANUELL] action erst eintragen, wenn ein Formular-Dienst gewählt und in datenschutz.html genannt ist. Bis dahin verschickt das Formular nichts Sinnvolles. -->
+  <form action="[MANUELL: Formular-URL]" method="post">
+    <h2>Wenn du magst: Bescheid bei neuen Regeln</h2>
+    <p class="hinweis">Freiwillig. Die Regeln oben kannst du ohne E-Mail lesen und speichern.
+    Mit deiner Adresse bekommst du nur eine Nachricht, wenn sich an dieser Anleitung etwas ändert.
+    Abmelden geht jederzeit: Antworte mit „STOP“ oder nutze den Abmeldelink in der Mail.
+    Mehr dazu in der <a href="datenschutz.html">Datenschutzerklärung</a>.</p>
+    <label for="email">Deine E-Mail</label>
+    <input id="email" name="email" type="email" autocomplete="email" inputmode="email" placeholder="name@beispiel.de" required>
+    <button type="submit">Eintragen</button>
+  </form>
+
+</main>
+
+<footer>
+  <a href="impressum.html">Impressum</a>
+  <a href="datenschutz.html">Datenschutz</a>
+</footer>
+
+</body>
+</html>

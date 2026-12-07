@@ -1,0 +1,190 @@
+{
+  "name": "eine-aufgabe-taeglich",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "days",
+              "triggerAtHour": 8,
+              "triggerAtMinute": 0
+            }
+          ]
+        }
+      },
+      "id": "153cf1ef-f4fb-57ab-9666-1d9ae533bfd2",
+      "name": "Jeden Tag 8:00",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [
+        0,
+        0
+      ],
+      "notes": "Startet täglich um 8:00 (Zeitzone Europe/Berlin, siehe Workflow-Einstellungen).",
+      "notesInFlow": true
+    },
+    {
+      "parameters": {
+        "executeOnce": true,
+        "command": "python3 ~/projekte/[MANUELL: Repo-Ordner]/eine-aufgabe/bot/taeglich.py --json"
+      },
+      "id": "39eaf197-bfdd-51c6-b70b-ad5a64d06847",
+      "name": "Tagesstand lesen",
+      "type": "n8n-nodes-base.executeCommand",
+      "typeVersion": 1,
+      "position": [
+        240,
+        0
+      ],
+      "notes": "Liest nur ~/projekte. Ohne Token, ohne Netzwerk. Pfad nur hier anpassen.",
+      "notesInFlow": true
+    },
+    {
+      "parameters": {
+        "resource": "message",
+        "operation": "sendAndWait",
+        "chatId": "[MANUELL: Chat-ID nur in n8n eintragen]",
+        "message": "={{ JSON.parse($json.stdout).nachricht }}",
+        "responseType": "freeText",
+        "options": {
+          "messageButtonLabel": "Antworten",
+          "responseFormTitle": "Was willst du heute weitermachen?",
+          "responseFormDescription": "Antworte mit einem Satz. JA, NEIN oder STOP gehen auch. Die Antwort landet nur im Tagebuch.",
+          "responseFormButtonLabel": "Ins Tagebuch",
+          "limitWaitTime": {
+            "values": {
+              "limitType": "afterTimeInterval",
+              "resumeAmount": 12,
+              "resumeUnit": "hours"
+            }
+          },
+          "appendAttribution": false
+        }
+      },
+      "id": "22e2101f-3841-515d-bda0-4afa1c93b04c",
+      "name": "Frage senden",
+      "type": "n8n-nodes-base.telegram",
+      "typeVersion": 1.2,
+      "position": [
+        480,
+        0
+      ],
+      "notes": "Schickt höchstens 12 Zeilen und genau eine Frage. Wartet bis zu 12 Stunden. Ohne Antwort passiert nichts.",
+      "notesInFlow": true,
+      "webhookId": "de508251-67dd-5b7e-94d4-b3fbb142f717"
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "ec083bd5-78df-55de-838c-08e9c72b62f7",
+              "leftValue": "={{ String($json.data?.text ?? '').trim().length > 0 }}",
+              "rightValue": "",
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "id": "8270bce4-4ac0-5f8c-b757-00889b813ce4",
+      "name": "IF: Antwort da",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        720,
+        0
+      ],
+      "notes": "Nur mit Antwort geht es weiter. Ohne Antwort endet der Lauf hier.",
+      "notesInFlow": true
+    },
+    {
+      "parameters": {
+        "executeOnce": true,
+        "command": "=python3 ~/projekte/[MANUELL: Repo-Ordner]/eine-aufgabe/bot/taeglich.py --antwort-b64 {{ String($json.data.text).trim().base64Encode() }} --stand-b64 {{ JSON.parse($('Tagesstand lesen').first().json.stdout).stand_b64 }}"
+      },
+      "id": "346dbb5a-06bc-5518-9361-6f18371fed6f",
+      "name": "Ins Tagebuch",
+      "type": "n8n-nodes-base.executeCommand",
+      "typeVersion": 1,
+      "position": [
+        960,
+        -100
+      ],
+      "notes": "Hängt Datum, Projektstand und Antwort an bot/tagebuch.md an. Base64, damit kein Text als Befehl laufen kann.",
+      "notesInFlow": true
+    }
+  ],
+  "connections": {
+    "Jeden Tag 8:00": {
+      "main": [
+        [
+          {
+            "node": "Tagesstand lesen",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Tagesstand lesen": {
+      "main": [
+        [
+          {
+            "node": "Frage senden",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Frage senden": {
+      "main": [
+        [
+          {
+            "node": "IF: Antwort da",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "IF: Antwort da": {
+      "main": [
+        [
+          {
+            "node": "Ins Tagebuch",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        []
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "Europe/Berlin",
+    "saveDataSuccessExecution": "all",
+    "saveDataErrorExecution": "all",
+    "saveManualExecutions": true,
+    "saveExecutionProgress": true
+  },
+  "pinData": {},
+  "meta": {
+    "templateCredsSetupCompleted": false
+  }
+}
