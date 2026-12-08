@@ -110,6 +110,47 @@ Hinweis: Das ist keine Steuer- oder Rechtsberatung. Für Einzelfälle Steuerbera
 | Beiträge auf dem Kanal | 25 |
 | Monatlicher Umsatz | erste 50 bis 150 € |
 
+## KI-Werkzeuge und Prompts aus Instagram
+
+Stand: 7. Dezember 2026. Ausgewertet wurden 30 Screenshots von Instagram-Beiträgen (chatgpttips, aiagently, madiyarbegenov, maxjohnscn, leo.ai8, danmartell und zwei Prompt-Karussells ohne sichtbaren Absender). Die vollständigen Prompts, auf Deutsch übertragen und an diesen Plan angepasst, stehen in [prompts.md](prompts.md). Der persönliche Assistent, der viele dieser Aufgaben übernimmt, liegt in [assistent/](../assistent/README.md).
+
+**Vorweg, ehrlich:** Fast alle dieser Beiträge enden mit „Kommentiere XY, dann schicke ich dir den Guide“. Das ist ein Lead-Magnet: Die Creator sammeln Follower und Kontakte und verkaufen danach Kurse. Die Prompts selbst sind brauchbar, aber kein Prompt erzeugt allein Einnahmen. Geld kommt weiterhin aus einem Produkt oder einer Dienstleistung, für die jemand bezahlt (siehe 90-Tage-Fahrplan). Die KI spart dabei vor allem Zeit.
+
+**Was du dir vom Muster abschauen kannst:** Der Ablauf „Kommentar-Stichwort → automatische Direktnachricht → Link zum Gratis-Geschenk → E-Mail-Liste“ ist genau der Lead-Magnet aus Regel 2 dieses Plans, nur auf Instagram umgesetzt. Das ist das eigentlich Wertvolle an diesen Beiträgen.
+
+### Sortiert nach realistischem Nutzen für dich
+
+| Rang | Idee | Wofür im Plan | Aufwand | Kosten | Realistischer Nutzen |
+|---|---|---|---|---|---|
+| 1 | **Denk-Prompts** (Klärung, Kritiker, Rückwärtsplanung, Entscheidungsmatrix, Chancen-Suche) | Woche 1 bis 2: Thema, Produkt und Plattform festlegen | gering | 0 € | hoch: bessere Entscheidungen in Stunden statt Wochen |
+| 2 | **Persönlicher Assistent** über Telegram (Aufgaben, Notizen, Ausgaben, Leads, Content-Ideen, Morgen-Briefing) | ganzer Fahrplan, besonders Kennzahlen und Nachfassen | einmalig 1 bis 2 Stunden | Claude-Abo | hoch: hält dich dran, nichts geht verloren |
+| 3 | **Content-Prompts** (Kanal-Grundstrategie, 60-Sekunden-Skripte, 10-Minuten-Skripte mit Überleitung zum Produkt) | Woche 3 bis 12: 2 bis 3 Beiträge pro Woche | mittel | 0 € | mittel bis hoch, wenn du regelmäßig veröffentlichst |
+| 4 | **Claude plus Gemini** für Bilder (Nano Banana), Videoanalyse und Sprachaufnahmen | Thumbnails, Analyse erfolgreicher Videos, Voiceover für gesichtslose Videos | mittel | Gemini-App mit Gratis-Kontingent; über die Schnittstelle wenige Cent pro Bild | mittel |
+| 5 | **Eigene kleine Apps mit Claude bauen** (CRM, Ausgaben, Notizen, Dashboard, Bild-Stapelbearbeitung) | eigene Werkzeuge statt Abos; später als Dienstleistung anbietbar | mittel bis hoch | Claude-Abo | mittel: als eigenes Werkzeug ja, als Produkt zum Verkaufen schwer (viel Konkurrenz) |
+| 6 | **Kostenlose Alternative:** NVIDIA Nemotron 3 Ultra über OpenCode im Terminal | Programmier- und Textarbeit ohne Abo | gering | 0 € (Gratis-Kontingent) | mittel: gut zum Ausprobieren, aber keine privaten Daten hineingeben |
+| 7 | **Trading-Prompts** | nicht Teil des Nebeneinkommen-Plans | gering | eigenes Kapital im Risiko | niedrig, siehe Warnung unten |
+
+### Was jede Idee konkret bringt
+
+**1. Denk-Prompts.** Zehn Prompts aus einem Karussell, die die KI vom Antwortgeber zum Sparringspartner machen. Für deinen Plan am wertvollsten: der „Chancen-Sucher“ (10 übersehene Möglichkeiten in deinem Fachgebiet, wer dafür zahlt), der „schonungslose Kritiker“ (5 größte Schwächen deiner Produktidee, bevor du Zeit investierst) und die „Entscheidungsmatrix“ (z. B. Digistore24 gegen CopeCart, oder Instagram gegen YouTube). Mit dem „Rückwärtsplaner“ lässt sich der 90-Tage-Fahrplan auf dein konkretes Thema herunterbrechen.
+
+**2. Persönlicher Assistent.** Das, was auf Instagram als „mein Bot erledigt alles“ gezeigt wird, ist meist Claude Code mit Skills, Datenablage und geplanten Aufgaben, oft per Chat-App bedient. Genau das ist in [assistent/](../assistent/README.md) als Prototyp angelegt. Die Infografik „Claude MBA“ (aiagently) beschreibt dieselbe Bauweise: Wissen ablegen (Projekte, CLAUDE.md), Abläufe als Skills festhalten, Werkzeuge anbinden (Drive, Gmail, Kalender, Notion), Aufgaben planen, sensible Schritte von dir freigeben lassen.
+
+**3. Content-Prompts für einen gesichtslosen Kanal** (chatgpttips). Drei Stufen: Grundstrategie (3 Kanalbeschreibungen mit Handlungsaufforderung, Farbpalette, Thumbnail-Schrift), 60-Sekunden-Shorts (Bildanweisung plus Text, der in 1,5 Sekunden zum Anhalten bringt) und 10-Minuten-Videos (Aufhänger in 3 Sekunden, alle 90 Sekunden eine neue offene Frage, Suchbegriffe für Stock-Videos, Schlusssatz mit Überleitung zum eigenen digitalen Produkt). Der letzte Punkt ist der wichtigste: Die Videos sollen dein Produkt oder deinen Lead-Magnet verkaufen, nicht von Werbeeinnahmen leben. Hinweis: YouTube zahlt nur im Partnerprogramm mit Mindestzahlen an Abonnenten und Wiedergabezeit aus und schließt massenhaft produzierte, sich wiederholende KI-Inhalte von der Monetarisierung aus. Also Qualität und eigene Sicht statt Masse.
+
+**4. Claude plus Gemini** (maxjohnscn). Claude schreibt, Gemini ergänzt, was Claude nicht kann: Bilder erzeugen (Nano Banana, z. B. 4 Varianten im eigenen Stil), ganze Videos ansehen, auch per YouTube-Link (nützlich, um zu verstehen, warum fremde Videos funktionieren), und Skripte als Audio vorlesen (Voiceover). Für den Start reicht die Gemini-App; die Prompts dafür stehen in [prompts.md](prompts.md). Bilder von KI auf Social Media als KI-generiert kennzeichnen, wo die Plattform es verlangt.
+
+**5. Eigene Apps mit Claude** (madiyarbegenov, 11 Folien). Gezeigt werden ein eigenes CRM (Kunden, Leads, Verkaufsphasen, Erinnerungen), ein Meeting-Notizen-Werkzeug (Mitschrift, Zusammenfassung, Aufgaben), ein Ausgaben-Tracker (Kategorien, unnötige Abos finden, Budget), ein Video-Editor (Pausen schneiden, Untertitel), ein Analytics-Dashboard, ein Bild-Stapeleditor (Größe, Komprimierung, Wasserzeichen), eine Notion-Alternative und ein „Viral Trends Analyzer“ (auf der Folie steht allerdings der Notion-Text, der Inhalt ist also unklar). Die Bildschirme sind Entwürfe mit erfundenen Zahlen. Realistisch für dich: Die einfachen Teile (Leads, Ausgaben, Notizen, Aufgaben, Meeting-Zusammenfassung) deckt der Assistent bereits ab. Wenn du darin Übung hast, lässt sich „kleine Werkzeuge oder Dashboards für lokale Betriebe bauen“ als Dienstleistung auf Fiverr anbieten.
+
+**6. Nemotron 3 Ultra über OpenCode** (leo.ai8). Offenes Modell von NVIDIA mit sehr großem Kontextfenster (1 Million Tokens), das in OpenCode und bei OpenRouter mit einer Gratis-Variante angeboten wird. Taugt zum Ausprobieren und für Arbeit ohne Abo. Gratis-Zugänge haben Nutzungsgrenzen und können Eingaben zur Verbesserung der Modelle verwenden, deshalb keine Kundendaten, Passwörter oder Finanzdaten eingeben. Ob es Claude Code ersetzt, sagt auch der Creator selbst: hängt vom Projekt ab.
+
+**7. Trading-Prompts** (6 Prompts: Setups finden, Chartanalyse, News zu Trades, Strategie-Backtest, Portfolio-Risiko, Trading-Journal). Wichtig:
+- Ein Sprachmodell kennt ohne angebundene Kursdaten weder den heutigen Markt noch echte Charts. Die Ausgaben klingen sicher, die Preise, Ziele und Trefferquoten können aber frei erfunden sein. Ein „Backtest“ per Prompt ohne echte Kursdaten ist kein Backtest.
+- Laut den Pflichthinweisen der Anbieter verlieren die meisten Privatkunden beim Handel mit CFDs Geld. Trading ist kein planbares Nebeneinkommen und gehört nicht in diesen Plan.
+- Sinnvoll nutzbar sind nur zwei der sechs: das **Trading-Journal-Review** (eigene Fehler und Verhaltensmuster finden) und die **Portfolio-Risikoanalyse** (Klumpenrisiken erkennen), jeweils mit deinen echten Daten und als Denkanstoß, nicht als Kauf- oder Verkaufssignal. Das ist keine Anlageberatung.
+
+**Fehlt noch:** Vom Beitrag „3 AI prompts that find you money“ (danmartell) ist nur der Titel zu sehen, die Prompts selbst nicht. Wenn du die übrigen Folien als Screenshot schickst, kommen sie dazu.
+
 ## Quellen (abgerufen am 7. Dezember 2026)
 
 - Digistore24 Preise: https://www.digistore24.com/de/preise/
@@ -123,3 +164,7 @@ Hinweis: Das ist keine Steuer- oder Rechtsberatung. Für Einzelfälle Steuerbera
 - Fiverr und Upwork: https://www.upwork.com/resources/upwork-vs-fiverr
 - Amazon PartnerNet Vergütung: https://partnernet.amazon.de/gp/associates/promo/advertisingfeeschedule
 - Kleinunternehmerregelung 2026: https://www.etl.de/aktuelles/bleiben-sie-2026-noch-kleinunternehmer/
+- Claude Code mit Telegram (Channels): https://code.claude.com/docs/de/channels
+- Geplante Aufgaben in Claude Code: https://code.claude.com/docs/en/scheduled-tasks
+- Nemotron 3 Ultra (Gratis-Variante): https://openrouter.ai/models/nvidia/nemotron-3-ultra-550b-a55b:free und https://opencode.ai/data/nvidia/nemotron-3-ultra
+- Nano Banana (Gemini-Bildmodell): https://openrouter.ai/models/google/gemini-2.5-flash-image
