@@ -1,0 +1,300 @@
+{
+  "name": "eine-aufgabe-freigabe",
+  "nodes": [
+    {
+      "parameters": {
+        "updates": [
+          "message"
+        ],
+        "additionalFields": {
+          "chatIds": "[MANUELL: Chat-ID nur in n8n eintragen]"
+        }
+      },
+      "id": "8eb5786e-df87-5340-8c91-7c735b0ff376",
+      "name": "Telegram Trigger",
+      "type": "n8n-nodes-base.telegramTrigger",
+      "typeVersion": 1.2,
+      "position": [
+        0,
+        0
+      ],
+      "notes": "Nimmt nur Nachrichten aus deinem Chat an. Solange der Platzhalter in 'Restrict to Chat IDs' steht, kommt nichts durch. Credential: Telegram, Token nur in n8n.",
+      "notesInFlow": true,
+      "webhookId": "a6cee1ad-2ef1-53c8-a76b-20ef09ae8372"
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "ad5507e3-0444-5c2e-93e8-85bf7b91535c",
+              "name": "text",
+              "type": "string",
+              "value": "={{ $json.message?.text ?? $json.message?.caption ?? ($json.message?.voice ? '[Sprachnachricht: Transkription noch nicht eingerichtet]' : '') }}"
+            },
+            {
+              "id": "34b286d2-bd13-59d5-8d0e-17859b9180c5",
+              "name": "chatId",
+              "type": "string",
+              "value": "={{ String($json.message?.chat?.id ?? '') }}"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "91a89335-7aa7-5fcf-a895-1c87e809a109",
+      "name": "Text weitergeben",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        240,
+        0
+      ],
+      "notes": "Gibt nur Text und Chat-ID weiter, sonst nichts.",
+      "notesInFlow": true
+    },
+    {
+      "parameters": {
+        "jsCode": "// Platzhalter für ein Sprachmodell: kein Token, kein Netzwerk, keine KI.\n// Regel: Wer hier später ein Modell einsetzt, lässt es NUR eine Aufgabenliste liefern.\nconst MAX_AUFGABEN = 10;\nconst out = [];\nfor (const item of $input.all()) {\n  const text = String(item.json.text || '').trim();\n  // Telegram-Befehle wie /start sind keine Aufgaben.\n  if (!text || text.startsWith('/')) continue;\n  const teile = text\n    .split(/[\\n;]+|(?<!\\d)\\.\\s+|\\s+und\\s+/i)\n    .map((t) => t.replace(/^\\s*(?:[-*•]|\\d+[.)])\\s+/, '').replace(/[.\\s]+$/, '').trim())\n    .filter((t) => t.length > 0)\n    .slice(0, MAX_AUFGABEN)\n    .map((t) => t.slice(0, 200));\n  if (teile.length === 0) continue;\n  out.push({\n    json: {\n      chatId: item.json.chatId,\n      aufgaben: teile.map((t) => '- [ ] ' + t).join('\\n'),\n      anzahl: teile.length,\n    },\n  });\n}\nreturn out;\n"
+      },
+      "id": "68b1de7c-6e00-5487-8de4-520d3fea36ee",
+      "name": "Modell-Platzhalter",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        480,
+        0
+      ],
+      "notes": "Platzhalter ohne Token. Liefert nur eine Aufgabenliste (höchstens 10 Punkte).",
+      "notesInFlow": true
+    },
+    {
+      "parameters": {
+        "resource": "message",
+        "operation": "sendAndWait",
+        "chatId": "={{ $json.chatId }}",
+        "message": "=Vorschlag für tasks.md:\n\n{{ $json.aufgaben }}\n\nIn tasks.md speichern? JA oder NEIN.\nOhne Antwort passiert nach 60 Minuten nichts.",
+        "approvalOptions": {
+          "values": {
+            "approvalType": "double",
+            "approveLabel": "JA",
+            "disapproveLabel": "NEIN"
+          }
+        },
+        "options": {
+          "limitWaitTime": {
+            "values": {
+              "limitType": "afterTimeInterval",
+              "resumeAmount": 60,
+              "resumeUnit": "minutes"
+            }
+          },
+          "appendAttribution": false
+        }
+      },
+      "id": "429089f2-f5a7-5ac8-96a9-4d72c2fc1f6f",
+      "name": "Frage JA/NEIN",
+      "type": "n8n-nodes-base.telegram",
+      "typeVersion": 1.2,
+      "position": [
+        720,
+        0
+      ],
+      "notes": "Schickt die Liste an deinen Chat und wartet höchstens 60 Minuten auf JA oder NEIN.",
+      "notesInFlow": true,
+      "webhookId": "bf7bff6c-70d9-5d7b-846d-637a42b532ef"
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "439db10d-3a18-5355-be28-9b74e662820f",
+              "leftValue": "={{ $json.data?.approved === true }}",
+              "rightValue": "",
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "id": "d04a3678-31b3-524d-9a41-8f4b5c124d7a",
+      "name": "IF: nur bei JA",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        960,
+        0
+      ],
+      "notes": "Nur ein ausdrückliches JA geht nach oben weiter. NEIN und keine Antwort enden hier.",
+      "notesInFlow": true
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "418b49b7-f0c3-5904-abcb-d8247dc9d7c2",
+              "name": "eintrag",
+              "type": "string",
+              "value": "={{ '\\n## ' + $now.toFormat('yyyy-MM-dd HH:mm') + ' (Telegram, freigegeben)\\n' + $('Modell-Platzhalter').first().json.aufgaben + '\\n' }}"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "cdd22a5e-dae7-5444-8f17-52b3be0b4e54",
+      "name": "Schreibe tasks.md: Eintrag",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        1200,
+        -100
+      ],
+      "notes": "Baut den Block für tasks.md: Datum, dann die Liste.",
+      "notesInFlow": true
+    },
+    {
+      "parameters": {
+        "operation": "toText",
+        "sourceProperty": "eintrag",
+        "options": {
+          "fileName": "tasks.md"
+        }
+      },
+      "id": "cb77b5f9-73b0-5836-98d0-47cd21791ced",
+      "name": "Schreibe tasks.md: Text",
+      "type": "n8n-nodes-base.convertToFile",
+      "typeVersion": 1.1,
+      "position": [
+        1440,
+        -100
+      ],
+      "notes": "Macht aus dem Eintrag ein Textobjekt, das n8n schreiben kann.",
+      "notesInFlow": true
+    },
+    {
+      "parameters": {
+        "operation": "write",
+        "fileName": "[MANUELL: Home-Ordner]/.n8n-files/tasks.md",
+        "options": {
+          "append": true
+        }
+      },
+      "id": "748ef472-0978-5bb9-b6d2-3271d904b416",
+      "name": "Schreibe tasks.md",
+      "type": "n8n-nodes-base.readWriteFile",
+      "typeVersion": 1,
+      "position": [
+        1680,
+        -100
+      ],
+      "notes": "Hängt den Block an tasks.md an. Pfad nur in n8n anpassen. Ab n8n 2.0 ist ~/.n8n-files erlaubt.",
+      "notesInFlow": true
+    }
+  ],
+  "connections": {
+    "Telegram Trigger": {
+      "main": [
+        [
+          {
+            "node": "Text weitergeben",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Text weitergeben": {
+      "main": [
+        [
+          {
+            "node": "Modell-Platzhalter",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Modell-Platzhalter": {
+      "main": [
+        [
+          {
+            "node": "Frage JA/NEIN",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Frage JA/NEIN": {
+      "main": [
+        [
+          {
+            "node": "IF: nur bei JA",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Schreibe tasks.md: Eintrag": {
+      "main": [
+        [
+          {
+            "node": "Schreibe tasks.md: Text",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Schreibe tasks.md: Text": {
+      "main": [
+        [
+          {
+            "node": "Schreibe tasks.md",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "IF: nur bei JA": {
+      "main": [
+        [
+          {
+            "node": "Schreibe tasks.md: Eintrag",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        []
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "Europe/Berlin",
+    "saveDataSuccessExecution": "all",
+    "saveDataErrorExecution": "all",
+    "saveManualExecutions": true,
+    "saveExecutionProgress": true
+  },
+  "pinData": {},
+  "meta": {
+    "templateCredsSetupCompleted": false
+  }
+}
