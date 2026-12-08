@@ -1,0 +1,125 @@
+# Nebeneinkommen-Plan
+
+Stand: 7. Dezember 2026. Gebühren und Grenzen wurden an diesem Tag per Websuche geprüft (Quellen am Ende). Preise ändern sich oft, deshalb vor dem Start jeweils die Preisseite des Anbieters ansehen.
+
+## Ziel
+
+Ein kleines, verlässliches Nebeneinkommen aufbauen, das wenig Startkapital braucht und mit der Zeit wächst. Erstes Etappenziel: der erste bezahlte Verkauf innerhalb von 90 Tagen. Zweites Etappenziel: 300 € pro Monat nach 12 Monaten.
+
+## Das Vorgehen in vier Regeln
+
+1. **Klein anfangen.** Ein einziges digitales Produkt für 5 bis 30 €, zum Beispiel eine Checkliste, Vorlage, ein Mini-E-Book oder ein kurzer Videokurs zu einem Thema, das du gut kannst.
+2. **Parallel eine E-Mail-Liste aufbauen.** Ab Tag 1 ein kostenloses Geschenk (Lead-Magnet) gegen die E-Mail-Adresse anbieten. Die Liste gehört dir, Follower auf Plattformen nicht.
+3. **Ein Kanal, konsequent.** Nur einen Kanal bespielen (z. B. Instagram, YouTube, TikTok, LinkedIn, Pinterest oder ein Blog), mindestens 3 Monate regelmäßig, bevor ein zweiter dazukommt.
+4. **Rechtliches früh klären.** Gewerbeanmeldung und Kleinunternehmerregelung vor dem ersten Verkauf prüfen (siehe unten).
+
+## Plattformen nach Einsatzzweck
+
+### Digitale Produkte verkaufen (oder als Affiliate empfehlen)
+
+**Empfehlung: Digistore24.** Deutscher Anbieter, keine Grundgebühr, eingebauter Affiliate-Marktplatz (andere können dein Produkt gegen Provision bewerben, du kannst fremde Produkte bewerben). Digistore24 tritt als Wiederverkäufer auf und berechnet und führt die Umsatzsteuer des Käuferlandes ab. Das erspart dir die EU-Umsatzsteuer beim Verkauf ins Ausland.
+
+| Plattform | Gebühr pro Verkauf | Grundgebühr | Umsatzsteuer | Hinweis |
+|---|---|---|---|---|
+| **Digistore24** | 7,9 % + 1 € (sinkt mit Umsatz bis 5 % + 1 €; über 400 € pro Verkauf 4,9 %) | 0 € | übernimmt Digistore24 | Affiliate-Marktplatz, deutschsprachig |
+| CopeCart | 4,9 % + 1 € | 0 € | übernimmt CopeCart | günstiger als Digistore24, ähnliches Modell |
+| Gumroad | 10 % + 0,50 $ zzgl. Zahlungsgebühr (ca. 2,9 % + 0,30 $); über den Gumroad-Marktplatz 30 % | 0 € | übernimmt Gumroad (Merchant of Record seit 2025) | englischsprachig, international |
+| Lemon Squeezy | 5 % + 0,50 $ (+ Zuschläge) | 0 € | übernimmt Lemon Squeezy | **nicht mehr empfohlen:** Neuanmeldungen seit 16.11.2026 geschlossen, Einstellung zum 31.03.2027 |
+| ablefy (früher elopage) | 2,7 % + 0,50 €; Steuerabwicklung als Wiederverkäufer +2,5 % + 1 € | ab 27 €/Monat | optional gegen Aufpreis | lohnt sich erst bei regelmäßigem Umsatz; Pakete mit Kursbereich ab 59 €/Monat |
+
+Rechenbeispiel für ein Produkt zu 19 €:
+- Digistore24: 7,9 % von 19 € = 1,50 € + 1 € = **ca. 2,50 € Gebühr**, du erhältst ca. 16,50 € (Umsatzsteuer übernimmt Digistore24 aus dem Bruttopreis, Details im Gebührenrechner von Digistore24).
+- CopeCart: 4,9 % von 19 € = 0,93 € + 1 € = **ca. 1,93 € Gebühr**.
+
+Für den Start mit kleinen Preisen sind Digistore24 oder CopeCart die beste Wahl: keine Fixkosten, Steuer wird erledigt. ablefy erst, wenn die monatliche Grundgebühr durch Umsatz klar gedeckt ist.
+
+### Online-Kurse
+
+Für ein erstes Produkt reicht der Kursbereich von Digistore24 oder CopeCart, oder ein Video-Paket als Download. Eigene Kursplattformen erst, wenn der Kurs sich verkauft:
+
+| Plattform | Preis (ab) | Transaktionsgebühr | Hinweis |
+|---|---|---|---|
+| Teachable | Starter 29 $/Monat (jährlich) bzw. 39 $ monatlich | 7,5 % im Starter-Tarif, 0 % ab Builder (69 $/Monat) | kein Gratis-Tarif mehr seit 2026 |
+| Kajabi | Basic 143 $/Monat (jährlich) bzw. 179 $ monatlich | nur Zahlungsgebühren | Komplettlösung mit Website und E-Mail, für den Start zu teuer |
+
+### E-Mail-Liste
+
+| Anbieter | Gratis-Tarif | Erster Bezahltarif |
+|---|---|---|
+| **MailerLite** | bis 250 Abonnenten, 2.500 E-Mails/Monat | ca. 12 $/Monat (500 Abonnenten) |
+| **Brevo** (früher Sendinblue) | 300 E-Mails/Tag, viele Kontakte | ca. 9 $/Monat |
+
+Beide haben Server in der EU bzw. bieten DSGVO-konforme Verarbeitung (Auftragsverarbeitungsvertrag abschließen). Für den Start: MailerLite, wegen der einfachen Landingpages und Formulare. Brevo, wenn die Liste über 250 Kontakte wächst und du noch nichts bezahlen willst.
+
+Wichtig: Double-Opt-in einschalten und ein Impressum plus Datenschutzerklärung verlinken.
+
+### Dienstleistungen (schnellster Weg zum ersten Geld)
+
+| Plattform | Gebühr für dich | Hinweis |
+|---|---|---|
+| Fiverr | 20 % pauschal | du stellst feste Angebote („Gigs“) ein, Kunden kommen zu dir |
+| Upwork | 0 bis 15 % je nach Auftrag | du bewirbst dich auf Projekte; Bewerbungen kosten „Connects“ |
+
+Gut geeignet, um parallel zum Produkt Geld zu verdienen und gleichzeitig herauszufinden, welche Probleme Kunden wirklich haben. Das liefert Ideen für das nächste digitale Produkt.
+
+### Affiliate-Marketing (Produkte anderer empfehlen)
+
+| Netzwerk | Provision | Hinweis |
+|---|---|---|
+| Amazon PartnerNet | je nach Kategorie ca. 1 bis 10 % | einfacher Einstieg, aber niedrige Sätze und 24-Stunden-Cookie; aktuelle Sätze im „Vergütungskatalog“ im PartnerNet |
+| Awin | je nach Händler, oft 5 bis 15 % | große Auswahl an deutschen Shops; Anmeldung mit kleiner, erstattbarer Kaution |
+| Digistore24-Marktplatz | oft 30 bis 50 % bei digitalen Produkten | höhere Provisionen, Produkte vorher selbst prüfen |
+
+Affiliate-Links immer als Werbung kennzeichnen (z. B. „*Werbelink“ oder „Anzeige“).
+
+## Rechtliches und Steuern (Deutschland)
+
+- **Gewerbeanmeldung:** Wer regelmäßig mit Gewinnabsicht verkauft, braucht in der Regel einen Gewerbeschein beim örtlichen Gewerbeamt (ca. 20 bis 60 €, oft online). Ausnahme: freiberufliche Tätigkeiten (z. B. Schreiben, Unterrichten) werden nur beim Finanzamt angemeldet. Danach kommt der Fragebogen zur steuerlichen Erfassung über ELSTER.
+- **Kleinunternehmerregelung (§ 19 UStG):** Seit 2025 gelten diese Grenzen: Umsatz im Vorjahr höchstens 25.000 €, im laufenden Jahr höchstens 100.000 €. Wer die 100.000 € im laufenden Jahr überschreitet, ist ab diesem Umsatz sofort umsatzsteuerpflichtig. Als Kleinunternehmer stellst du Rechnungen ohne Umsatzsteuer aus. Bei Digistore24 und CopeCart ist der Anbieter der Verkäufer an den Kunden; du rechnest mit dem Anbieter ab. Das vorher mit Steuerberatung oder Finanzamt klären.
+- **Einkommensteuer:** Gewinne aus dem Nebengewerbe gehören in die Steuererklärung (Anlage G oder S, Einnahmen-Überschuss-Rechnung). Für Arbeitnehmer gibt es keinen pauschalen Freibetrag für Nebeneinkünfte aus Gewerbe; nur Nebeneinkünfte ohne Lohnsteuerabzug bis 410 € im Jahr bleiben steuerfrei (Härteausgleich).
+- **Arbeitgeber informieren,** falls der Arbeitsvertrag Nebentätigkeiten anzeigepflichtig macht.
+- **Impressum und Datenschutzerklärung** auf Website und Social-Media-Profilen.
+
+Hinweis: Das ist keine Steuer- oder Rechtsberatung. Für Einzelfälle Steuerberatung oder die IHK-Gründungsberatung (oft kostenlos) nutzen.
+
+## 90-Tage-Fahrplan
+
+**Woche 1 bis 2: Grundlagen**
+- Thema festlegen: Wobei fragen dich andere regelmäßig um Rat?
+- Gewerbe anmelden, Kleinunternehmerregelung im Fragebogen wählen.
+- Kanal auswählen und Profil einrichten.
+- MailerLite-Konto anlegen, Lead-Magnet (eine Seite Checkliste) erstellen.
+
+**Woche 3 bis 6: Produkt bauen**
+- Produkt für 5 bis 30 € erstellen (Ziel: in 2 bis 3 Wochen fertig, nicht perfekt).
+- Bei Digistore24 (oder CopeCart) anmelden, Produkt anlegen und zur Freigabe einreichen.
+- 2 bis 3 Beiträge pro Woche auf dem gewählten Kanal veröffentlichen, jeweils mit Hinweis auf den Lead-Magnet.
+
+**Woche 7 bis 12: Verkaufen und lernen**
+- Produkt per E-Mail an die Liste vorstellen (kleine Startaktion, z. B. Einführungspreis für 7 Tage).
+- Feedback der ersten Käufer einholen.
+- Optional: passende Dienstleistung auf Fiverr anbieten, um schneller Einnahmen zu haben.
+- Nach 90 Tagen auswerten: Verkäufe, Listenwachstum, welche Beiträge funktionieren. Dann entscheiden: Preis anpassen, zweites Produkt, Affiliate-Programm für das eigene Produkt öffnen.
+
+## Kennzahlen zum Verfolgen
+
+| Kennzahl | Ziel nach 90 Tagen |
+|---|---|
+| E-Mail-Abonnenten | 100 |
+| Verkäufe | 10 |
+| Beiträge auf dem Kanal | 25 |
+| Monatlicher Umsatz | erste 50 bis 150 € |
+
+## Quellen (abgerufen am 7. Dezember 2026)
+
+- Digistore24 Preise: https://www.digistore24.com/de/preise/
+- CopeCart Preise: https://copecart.com/en/pricing
+- Gumroad Gebühren: https://checkoutpage.com/blog/gumroad-fees
+- Lemon Squeezy Einstellung und Gebühren: https://checkoutpage.com/tools/lemon-squeezy-fee-calculator
+- ablefy Preise: https://omr.com/de/reviews/product/ablefy
+- Teachable Preise: https://ecommerce-platforms.com/ecommerce-reviews/teachable-pricing
+- Kajabi Preise: https://checkoutpage.com/blog/kajabi-pricing
+- Brevo und MailerLite: https://dreamlit.ai/blog/brevo-vs-mailerlite
+- Fiverr und Upwork: https://www.upwork.com/resources/upwork-vs-fiverr
+- Amazon PartnerNet Vergütung: https://partnernet.amazon.de/gp/associates/promo/advertisingfeeschedule
+- Kleinunternehmerregelung 2026: https://www.etl.de/aktuelles/bleiben-sie-2026-noch-kleinunternehmer/
