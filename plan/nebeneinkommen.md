@@ -149,6 +149,8 @@ Stand: 7. Dezember 2026. Ausgewertet wurden 30 Screenshots von Instagram-Beiträ
 - Laut den Pflichthinweisen der Anbieter verlieren die meisten Privatkunden beim Handel mit CFDs Geld. Trading ist kein planbares Nebeneinkommen und gehört nicht in diesen Plan.
 - Sinnvoll nutzbar sind nur zwei der sechs: das **Trading-Journal-Review** (eigene Fehler und Verhaltensmuster finden) und die **Portfolio-Risikoanalyse** (Klumpenrisiken erkennen), jeweils mit deinen echten Daten und als Denkanstoß, nicht als Kauf- oder Verkaufssignal. Das ist keine Anlageberatung.
 
+**8. Einkommens-Prompts** (Karussell vom 8. Dezember 2026, 6 Prompts: Gesamtplan, Ideen finden, digitale Produkte, Inhalte zu Einnahmen machen, Automatisieren, weitere Standbeine). Das Versprechen „verdient, während du schläfst“ stimmt nicht, die Prompts selbst passen aber genau zum 90-Tage-Fahrplan. Überarbeitet mit einem gemeinsamen Steckbrief statt Platzhaltern, Rückfragen vor der Antwort, Umsatz nur als Spanne mit drei Szenarien und deutschem Rechtsrahmen. Stehen in [prompts-einkommen.md](prompts-einkommen.md), mit Reihenfolge nach Fahrplan-Woche.
+
 **Fehlt noch:** Vom Beitrag „3 AI prompts that find you money“ (danmartell) ist nur der Titel zu sehen, die Prompts selbst nicht. Wenn du die übrigen Folien als Screenshot schickst, kommen sie dazu.
 
 ## Quellen (abgerufen am 7. Dezember 2026)

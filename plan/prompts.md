@@ -1,6 +1,6 @@
 # Prompt-Sammlung
 
-Aus Instagram-Screenshots übernommen (Stand 7. Dezember 2026), ins Deutsche übertragen und an den [Nebeneinkommen-Plan](nebeneinkommen.md) angepasst. Text in [eckigen Klammern] durch deine Angaben ersetzen. Die Prompts funktionieren in Claude, ChatGPT oder Gemini.
+Aus Instagram-Screenshots übernommen (Stand 7. Dezember 2026), ins Deutsche übertragen und an den [Nebeneinkommen-Plan](nebeneinkommen.md) angepasst. Text in [eckigen Klammern] durch deine Angaben ersetzen. Die Prompts funktionieren in Claude, ChatGPT oder Gemini. Die Prompts für Gesamtplan, Ideensuche, Produkt, Content-Einnahmen, Automatisierung und weitere Standbeine stehen in [prompts-einkommen.md](prompts-einkommen.md).
 
 Tipp: Gib zu Beginn immer kurz deine Lage mit, zum Beispiel: „Ich baue nebenberuflich ein Nebeneinkommen mit einem digitalen Produkt für 5 bis 30 € auf, verkauft über Digistore24, mit einer E-Mail-Liste bei MailerLite. Ich habe etwa [X] Stunden pro Woche.“
 
