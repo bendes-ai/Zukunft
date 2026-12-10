@@ -1,6 +1,6 @@
 # Einkommens-Prompts
 
-Sechs Prompts aus einem Instagram-Karussell (Stand 8. Dezember 2026), ins Deutsche übertragen, umformuliert und an den [Nebeneinkommen-Plan](nebeneinkommen.md) angepasst. Sie ergänzen die [Prompt-Sammlung](prompts.md).
+Sechs Prompts aus einem Instagram-Karussell (Stand 8. Dezember 2026), ins Deutsche übertragen, umformuliert und an den [Nebeneinkommen-Plan](nebeneinkommen.md) angepasst. Sie ergänzen die [Prompt-Sammlung](prompts.md). Dazu kommt die Etsy-Kette E.7 bis E.11 aus einem weiteren Karussell (10. Dezember 2026).
 
 **Vorweg, ehrlich:** Der Beitrag verspricht ein „passives Einkommen, das verdient, während du schläfst“. Das stimmt so nicht. Jede der Ideen braucht am Anfang viel Arbeit und später Pflege, und kein Prompt erzeugt allein Umsatz. Deshalb verlangt jeder Prompt unten ausdrücklich realistische Spannen, Annahmen und Risiken statt Versprechen.
 
@@ -153,3 +153,93 @@ Regeln für deine Antwort:
 > [Grundregeln]
 
 **Wann:** erst bei der 90-Tage-Auswertung. Vorher lenkt ein zweites Standbein nur vom ersten ab (Regel 3 im Plan: ein Kanal, konsequent).
+
+## E.7 bis E.11 Etsy-Kette: aus Beschwerden ein Produkt machen
+
+Aus einem Instagram-Karussell vom 10. Dezember 2026 („mit Etsy und Claude 15.000 $ im Monat“, 5 Schritte), übersetzt und überarbeitet. Die Zahl im Titel ist unbelegt und bleibt hier weg. Brauchbar ist der Ablauf: **Nische mit nachweislicher Nachfrage → schlechte Bewertungen der Bestseller auswerten → Produkt bauen, das die häufigsten Beschwerden behebt → sauber einstellen → eigene Kurzvideos als Besucherquelle.** Die Kette passt auch für Digistore24 oder CopeCart; Etsy ist nur ein Marktplatz mit eingebauter Suche.
+
+**Vorher lesen:** die Einordnung „Etsy mit Claude“ im [Plan](nebeneinkommen.md) (Regeln zu KI, Gebühren, Sättigung).
+
+| Schritt | Prompt | Woche im 90-Tage-Fahrplan |
+|---|---|---|
+| 1 | E.7 Nische mit Nachfrage finden | Woche 1 bis 2 |
+| 2 | E.8 Schlechte Bewertungen auswerten | Woche 2 |
+| 3 | E.9 Die Lösung bauen | Woche 3 bis 6 |
+| 4 | E.10 Angebot richtig einstellen | Woche 6 |
+| 5 | E.11 Eigene Besucher über Kurzvideos | ab Woche 6 |
+
+### E.7 Nische mit Nachfrage finden
+
+> Handle wie eine Marktanalystin oder ein Marktanalyst für digitale Vorlagen auf Etsy.
+>
+> [Steckbrief]
+>
+> Breite Kategorie, die mich interessiert: [MANUELL, z. B. Notion-Vorlagen, Planer, Tabellen, Checklisten]
+>
+> 1. Erkläre, woran ich auf Etsy echte Nachfrage erkenne (Zahl der Bewertungen, Hinweis „in X Warenkörben“, Bestseller-Abzeichen) und welche Anzeichen täuschen können.
+> 2. Schlag 10 enge Nischen innerhalb der Kategorie vor, jeweils für eine bestimmte Berufsgruppe oder Lebenslage (Muster: nicht „Notion-Vorlagen“, sondern „Redaktionsplan in Notion für Immobilienmakler“). Mindestens 4 sollen an meine Fähigkeiten oder meine Zielgruppe anknüpfen.
+> 3. Bewerte jede Nische in einer Tabelle: vermutete Nachfrage, Konkurrenzdichte, Preisniveau, Passung zu mir, Risiko, dass Etsys KI-Regeln das Produkt verbieten.
+> 4. Sag mir für die besten 3 genau, welche Suchbegriffe ich auf Etsy selbst eingeben und was ich bei den ersten 20 Treffern notieren soll (Titel, Preis, Bewertungen, Abzeichen).
+>
+> [Grundregeln]
+
+**Wichtig:** Die KI kennt die aktuellen Etsy-Zahlen nicht. Die Prüfung der Treffer machst du selbst im Browser.
+
+### E.8 Schlechte Bewertungen auswerten
+
+> Handle wie eine Produktforscherin oder ein Produktforscher. Unten stehen Bewertungen mit 1 bis 3 Sternen zu den meistverkauften Angeboten in meiner Nische. Erfinde keine weiteren.
+>
+> Nische: [MANUELL]
+> Bewertungen: [MANUELL: eingefügter Text, je Bewertung Angebot, Sterne, Wortlaut]
+>
+> 1. Gruppiere die Beschwerden in Themen und zähle, wie oft jedes vorkommt.
+> 2. Erstelle eine Tabelle mit drei Spalten: Beschwerde (mit einem Beispiel-Zitat) | Was die Verkäufer übersehen | Wie ein besseres Produkt das löst.
+> 3. Markiere die 3 Beschwerden, die am häufigsten sind und sich am leichtesten beheben lassen.
+> 4. Nenne Beschwerden, die nichts mit dem Produkt zu tun haben (z. B. falsche Erwartung, Technikproblem beim Käufer), und wie eine klare Beschreibung sie verhindert.
+>
+> [Grundregeln]
+
+**So kommst du an die Bewertungen:** Im Original liest Claude in Chrome die 20 Angebote und alle Bewertungen mit 1 bis 3 Sternen selbst aus. Das geht, aber nur in deinem eigenen Browser, in normalem Tempo und für deine eigene Recherche; Etsys Nutzungsbedingungen verbieten massenhaftes automatisches Auslesen. Die sichere Variante: Bewertungen von Hand kopieren, 20 Angebote reichen. Namen von Käufern dabei weglassen.
+
+### E.9 Die Lösung bauen
+
+> Handle wie eine Produktgestalterin oder ein Produktgestalter für digitale Vorlagen. Grundlage ist die Beschwerde-Tabelle aus der vorigen Antwort.
+>
+> 1. Entwirf ein Produkt (Notion-Vorlage, Tabelle, Checkliste oder Vorlagensammlung), das die 3 markierten Beschwerden behebt. Zeig für jede Beschwerde, welche Eigenschaft sie löst.
+> 2. Halte es einfach: eine Startseite, höchstens 5 Bereiche, Zusätzliches in einem Bereich „Später nutzen“. Es muss in der kostenlosen Version des Werkzeugs und auf dem Handy funktionieren.
+> 3. Erstelle die Inhalte vollständig (Seitenstruktur, Felder, Beispieleinträge, Kurzanleitung in 5 Schritten).
+> 4. Schlag ein kleines Zusatzpaket vor, das den Preis rechtfertigt (z. B. kurze Videoanleitung, die ich selbst aufnehme), und einen Preis mit Begründung. Kein Preis unter 5 €, weil Billigpreise wie geringer Wert wirken.
+>
+> [Grundregeln]
+
+**Selbst prüfen:** Baue das Produkt selbst im Werkzeug nach und teste es, bevor du es einstellst. Prompt-Pakete und reine Anleitungen sind auf Etsy riskant (siehe Einordnung im Plan); eine funktionierende Vorlage, die du selbst gestaltet hast, ist sicherer.
+
+### E.10 Angebot richtig einstellen
+
+> Handle wie eine Expertin oder ein Experte für Etsy-Suchoptimierung.
+>
+> Produkt: [Ergebnis aus E.9]
+>
+> 1. Schreib 3 Titel-Varianten. Der wichtigste Suchbegriff steht vorn; keine Aneinanderreihung von Schlagworten.
+> 2. Schlag 13 Tags vor (Etsys Höchstzahl), jeweils höchstens 20 Zeichen, mit Begriffen, die Käufer wirklich eingeben.
+> 3. Schreib die Beschreibung: erste Zeile sagt, was es ist und was man braucht (z. B. „Notion-Vorlage, funktioniert mit dem kostenlosen Notion-Konto“), dann Nutzen, Inhalt, Anleitung zum Öffnen, Hinweis, dass es eine digitale Datei ist.
+> 4. Füge am Ende eine sachliche Zeile zur KI-Nutzung an, z. B. „Gestaltet von mir; Texte und Struktur mit Hilfe von KI entworfen und von mir geprüft.“
+> 5. Nenne, was im Etsy-Formular einzustellen ist (wer hat es gemacht, digitale Datei) und welche Pflichtangaben ich als Verkäufer aus Deutschland brauche.
+>
+> [Grundregeln]
+
+### E.11 Eigene Besucher über Kurzvideos
+
+> Handle wie eine Texterin oder ein Texter für Kurzvideos (Reels, TikTok, Shorts).
+>
+> Produkt: [Ergebnis aus E.9]
+> Beschwerden aus E.8: [die 3 markierten]
+>
+> 1. Schreib 10 Skripte für 20 bis 40 Sekunden. Jedes beginnt mit einer echten Beschwerde als Aufhänger („Du hast eine Budget-Vorlage gekauft und nach zwei Tagen aufgegeben?“), zeigt dann die Lösung am Bildschirm und endet mit einem Kommentar-Stichwort.
+> 2. Gib zu jedem Skript an, was im Bild zu sehen ist (Bildschirmaufnahme, Text auf dem Bild).
+> 3. Schreib die automatische Direktnachricht für das Stichwort, mit Link zum Etsy-Angebot oder zum Gratis-Geschenk.
+> 4. Erinnere an die Kennzeichnung als Werbung, wenn ich das eigene Produkt bewerbe.
+>
+> [Grundregeln]
+
+**Abgleich:** Das ist derselbe Weg Beitrag → Stichwort → Direktnachricht wie in E.4 und bei „Eine Aufgabe“.
