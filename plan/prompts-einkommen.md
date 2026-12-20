@@ -1,6 +1,6 @@
 # Einkommens-Prompts
 
-Sechs Prompts aus einem Instagram-Karussell (Stand 8. Dezember 2026), ins Deutsche übertragen, umformuliert und an den [Nebeneinkommen-Plan](nebeneinkommen.md) angepasst. Sie ergänzen die [Prompt-Sammlung](prompts.md). Dazu kommt die Etsy-Kette E.7 bis E.11 aus einem weiteren Karussell (10. Dezember 2026).
+Sechs Prompts aus einem Instagram-Karussell (Stand 8. Dezember 2026), ins Deutsche übertragen, umformuliert und an den [Nebeneinkommen-Plan](nebeneinkommen.md) angepasst. Sie ergänzen die [Prompt-Sammlung](prompts.md). Dazu kommt die Etsy-Kette E.7 bis E.11 aus einem weiteren Karussell (10. Dezember 2026) und der ausführliche Etsy-Block E.12 bis E.15 für Bewertungen und Videoskripte (20. Dezember 2026).
 
 **Vorweg, ehrlich:** Der Beitrag verspricht ein „passives Einkommen, das verdient, während du schläfst“. Das stimmt so nicht. Jede der Ideen braucht am Anfang viel Arbeit und später Pflege, und kein Prompt erzeugt allein Umsatz. Deshalb verlangt jeder Prompt unten ausdrücklich realistische Spannen, Annahmen und Risiken statt Versprechen.
 
@@ -199,7 +199,7 @@ Aus einem Instagram-Karussell vom 10. Dezember 2026 („mit Etsy und Claude 15.0
 >
 > [Grundregeln]
 
-**So kommst du an die Bewertungen:** Im Original liest Claude in Chrome die 20 Angebote und alle Bewertungen mit 1 bis 3 Sternen selbst aus. Das geht, aber nur in deinem eigenen Browser, in normalem Tempo und für deine eigene Recherche; Etsys Nutzungsbedingungen verbieten massenhaftes automatisches Auslesen. Die sichere Variante: Bewertungen von Hand kopieren, 20 Angebote reichen. Namen von Käufern dabei weglassen.
+**So kommst du an die Bewertungen:** Im Original liest Claude in Chrome die 20 Angebote und alle Bewertungen mit 1 bis 3 Sternen selbst aus. Das machen wir nicht: Etsys Nutzungsbedingungen verbieten das automatische Auslesen der Seite. Bewertungen nur von Hand kopieren oder als Screenshot sichern, 20 Angebote reichen. Namen von Käufern dabei weglassen. Die Kopiervorlage dafür und eine ausführliche Fassung dieses Prompts stehen in E.12 und E.13.
 
 ### E.9 Die Lösung bauen
 
@@ -243,3 +243,102 @@ Aus einem Instagram-Karussell vom 10. Dezember 2026 („mit Etsy und Claude 15.0
 > [Grundregeln]
 
 **Abgleich:** Das ist derselbe Weg Beitrag → Stichwort → Direktnachricht wie in E.4 und bei „Eine Aufgabe“.
+
+## E.12 bis E.15 Etsy-Block: Bewertungen auswerten und Videoskripte
+
+Ausführliche Fassung von Schritt 2 und Schritt 5 aus dem Etsy-Karussell (Screenshots vom 14. Dezember 2026). E.8 und E.11 oben sind die Kurzfassungen; dieser Block ersetzt sie, wenn du es gründlich machen willst. Reihenfolge: **E.12 sammeln → E.13 gruppieren → (E.9, E.10) → E.14 Skripte → E.15 prüfen.**
+
+**Vier Regeln, die für den ganzen Block gelten:**
+
+1. **Bewertungen nur von Hand.** Kopieren oder Screenshot, kein Auslesen per Browser-Automatisierung, auch nicht mit Claude in Chrome. Etsys Nutzungsbedingungen verbieten das automatische Auslesen. Käufernamen und Profilbilder lässt du weg.
+2. **Eigenes Design ist Pflicht.** Im Etsy-Formular gibst du an, dass du das Produkt selbst gestaltet hast (Kategorie „Designed by“, von einem Verkäufer gestaltet). Das stimmt nur, wenn du das Produkt selbst gestaltet, gebaut und getestet hast. Fremde Vorlagen nachbauen oder Texte aus Konkurrenz-Angeboten übernehmen ist tabu.
+3. **KI-Nutzung offenlegen.** Etsy verlangt eine Angabe, wenn KI beteiligt war, sonst kann das Angebot entfernt werden. Eine Zeile in der Beschreibung reicht (Beispiel in E.10). KI-erzeugte Anleitungen sind seit Oktober 2026 verboten, siehe Einordnung im [Plan](nebeneinkommen.md).
+4. **Zahlen aus dem Karussell sind nur Illustration.** Preise, Bewertungszahlen und „in 20+ Warenkörben“ auf den Screenshots sind Beispiele aus einem fremden Markt (englischsprachig, Dollar). Für deine Nische zählen nur die Zahlen, die du selbst siehst.
+
+Etsy bleibt dabei ein **zusätzlicher Verkaufsort**, nicht der Hauptweg (siehe Empfehlung im Plan). Die Auswertung aus E.13 hilft dir genauso für Digistore24 oder CopeCart.
+
+### E.12 Bewertungen von Hand sammeln (Kopiervorlage, ohne KI)
+
+So gehst du vor:
+
+1. Auf Etsy deinen Suchbegriff aus E.7 eingeben, nach Relevanz sortiert lassen.
+2. Die ersten 20 Angebote öffnen, die mindestens 50 Bewertungen haben (weniger sagt zu wenig).
+3. Je Angebot die Bewertungen nach „niedrigste zuerst“ sortieren, falls angeboten, sonst durchblättern, und alle mit 1 bis 3 Sternen kopieren. Höchstens 15 je Angebot, damit kein Angebot die Auswertung dominiert.
+4. In diese Vorlage eintragen, in einer Datei auf deinem Gerät (nicht im öffentlichen Repo):
+
+```text
+Angebot: A1 | Preis: __ € | Bewertungen gesamt: __ | Abzeichen: Bestseller ja/nein | Format: Notion/Tabelle/PDF
+- 2 Sterne | „Wortlaut der Bewertung“
+- 1 Stern | „Wortlaut der Bewertung“
+Angebot: A2 | ...
+```
+
+Statt der Shop-Namen nur A1 bis A20 verwenden; welche Nummer welcher Shop ist, notierst du getrennt für dich. Screenshots gehen auch: Claude kann den Text aus Bildern lesen, schick dann höchstens 10 Bilder pro Nachricht und schneide Käufernamen vorher ab.
+
+**Faustregel für die Menge:** Unter 40 Bewertungen insgesamt ist die Auswertung wackelig. Dann lieber 10 weitere Angebote dazunehmen oder eine benachbarte Nische prüfen.
+
+### E.13 Beschwerden gruppieren
+
+> Handle wie eine Produktforscherin oder ein Produktforscher. Unten stehen Bewertungen mit 1 bis 3 Sternen zu den meistverkauften Etsy-Angeboten in meiner Nische, von mir von Hand gesammelt. Arbeite nur mit diesen Bewertungen; erfinde keine weiteren und keine Zahlen.
+>
+> Nische: [MANUELL]
+> Produktart, die ich bauen will: [MANUELL, z. B. Notion-Vorlage, Tabelle, druckbare Checkliste]
+> Bewertungen: [MANUELL: Text im Format aus E.12 oder Screenshots]
+>
+> 1. Lies alle Bewertungen und nenne zuerst: Anzahl Bewertungen, Anzahl Angebote, und ob die Menge für eine belastbare Aussage reicht.
+> 2. Gruppiere die Beschwerden in 5 bis 10 Themen. Eine Bewertung darf mehreren Themen angehören. Gib für jedes Thema an: Name, Anzahl Bewertungen, in wie vielen verschiedenen Angeboten es vorkommt, und 1 bis 2 kurze Beispiel-Zitate (gekürzt, ohne Namen).
+> 3. Erstelle die Haupttabelle, sortiert nach Häufigkeit:
+>    Beschwerde | Was die Verkäufer übersehen | Wie mein Produkt das löst | Aufwand für mich (gering/mittel/hoch)
+> 4. Trenne in einer zweiten, kurzen Tabelle Beschwerden, die nichts mit dem Produkt zu tun haben (falsche Erwartung, Technikproblem beim Käufer, Lieferung der Datei, Preis-Ärger). Schreib zu jeder einen Satz, mit dem eine klare Beschreibung sie verhindert.
+> 5. Wähle die 3 Beschwerden, die am häufigsten sind, in mehreren Angeboten vorkommen und sich mit wenig Aufwand beheben lassen. Begründe die Wahl in je einem Satz.
+> 6. Fasse alles in einem **Beschwerde-Steckbrief** zusammen, den ich in die nächsten Prompts kopiere: die 3 gewählten Beschwerden, je ein typisches Zitat, je die Lösung in einem Satz, und 3 Formulierungen, wie Käufer das Problem selbst beschreiben (für Titel, Tags und Videos).
+> 7. Sag offen, wo die Datenlage dünn ist (z. B. ein Thema stammt fast nur aus einem Angebot).
+>
+> [Grundregeln]
+
+**Danach:** Beschwerde-Steckbrief in E.9 (Produkt bauen) und E.10 (Angebot einstellen) einfügen. Das Produkt baust und testest du selbst, bevor E.14 kommt; Videos über ein Produkt, das es noch nicht gibt, sind verschenkte Arbeit.
+
+### E.14 10 Videoskripte aus echten Beschwerden
+
+> Handle wie eine Texterin oder ein Texter für Kurzvideos (Instagram Reels, TikTok, YouTube Shorts) auf Deutsch.
+>
+> Produkt: [Ergebnis aus E.9, mit Preis und Etsy-Link oder Platzhalter LINK]
+> Beschwerde-Steckbrief: [Ergebnis aus E.13]
+> Mein Kanal: [MANUELL: z. B. Instagram von „Eine Aufgabe“, Follower-Zahl, 0 ist gültig]
+> Was ich zeigen kann: Bildschirmaufnahmen des Produkts, meine Hände, meine Stimme. [MANUELL: Gesicht ja/nein]
+>
+> 1. Schreib 10 Skripte für 20 bis 40 Sekunden. Verteile sie auf die 3 Beschwerden (z. B. 4/3/3) und nutze mindestens 4 verschiedene Aufhänger-Arten: Frage, Fehler, Vorher/Nachher, „3 Dinge, die …“, kurze Geschichte.
+> 2. Jedes Skript beginnt mit der Beschwerde in den Worten der Käufer, als Frage oder Aussage an den Zuschauer, nie als Zitat mit Namen und nie mit dem Namen eines Konkurrenz-Shops.
+> 3. Aufbau je Skript als Tabelle mit Sekunden: Aufhänger (0–3 s) | Problem (bis 10 s) | Lösung am Bildschirm (bis 30 s) | Aufforderung (letzte 5 s).
+> 4. Gib zu jeder Zeile an, was im Bild zu sehen ist (Bildschirmaufnahme, Text auf dem Bild, Schnitt) und den gesprochenen Text. Text auf dem Bild höchstens 7 Wörter.
+> 5. Jedes Skript endet mit einem Kommentar-Stichwort in Großbuchstaben (ein Wort, zum Produkt passend). Verwende für alle 10 dasselbe Stichwort, damit eine einzige Automatik reicht.
+> 6. Schreib die automatische Direktnachricht für das Stichwort: kurz, freundlich, mit Link zum Etsy-Angebot, Preis und dem Hinweis, dass es eine digitale Datei ist. Dazu eine zweite Fassung mit Gratis-Geschenk statt Kauflink.
+> 7. Schreib zu jedem Skript eine Bildunterschrift (höchstens 3 Sätze) mit „Werbung“ am Anfang, weil ich mein eigenes Produkt bewerbe, und 3 bis 5 passende Hashtags.
+> 8. Keine Umsatz- oder Erfolgsversprechen, keine erfundenen Zahlen („über 1.000 Käufer“), keine gestellten Kommentare oder Bewertungen.
+>
+> [Grundregeln]
+
+**Selbst prüfen:** Vor dem Posten die Videos aus E.14 durch E.15 laufen lassen. Für das Stichwort brauchst du eine Automatik für Direktnachrichten (z. B. ManyChat oder die Instagram-eigene Funktion); das ist derselbe Weg wie bei „Eine Aufgabe“. Wenn ein Video KI-erzeugte Bilder oder Stimmen enthält, musst du es auf Instagram und TikTok als KI-Inhalt kennzeichnen; reine Bildschirmaufnahmen mit deiner Stimme brauchen das nicht.
+
+### E.15 Regel-Check vor dem Veröffentlichen
+
+> Handle wie eine kritische Prüferin oder ein kritischer Prüfer für Etsy-Angebote und Werbevideos in Deutschland. Prüfe die Texte unten. Ändere nichts stillschweigend, sondern liste jeden Fund.
+>
+> Angebotstext (Titel, Beschreibung, Tags): [Ergebnis aus E.10]
+> Videoskripte, Bildunterschriften, Direktnachricht: [Ergebnis aus E.14]
+>
+> Prüfe in einer Tabelle (Fundstelle | Problem | Vorschlag) diese Punkte:
+> 1. Ist eine Zeile zur KI-Nutzung vorhanden und ehrlich?
+> 2. Passt alles zu „von mir gestaltet“, oder klingt etwas nach übernommenem oder rein KI-erzeugtem Produkt?
+> 3. Ist das Produkt eine KI-erzeugte Anleitung im Sinne der Etsy-Regeln (Risiko einschätzen)?
+> 4. Stehen Zahlen, Versprechen oder Vergleiche drin, die ich nicht belegen kann?
+> 5. Werden Konkurrenten, Shops oder Käufer erkennbar genannt oder schlecht gemacht?
+> 6. Ist jede Bildunterschrift als Werbung gekennzeichnet?
+> 7. Sagt die erste Zeile der Beschreibung, was es ist und was man braucht (Programm, Konto, Gerät)?
+> 8. Fehlen Pflichtangaben für einen Verkäufer aus Deutschland (Impressum, Widerrufsbelehrung, Zustimmung zum sofortigen Download)?
+>
+> Schließe mit „bereit“ oder „noch nicht bereit“ und den 3 wichtigsten Änderungen.
+>
+> [Grundregeln]
+
+**Wichtig:** Der Check ersetzt keine Rechtsberatung. Etsys Regeln ändern sich oft; [MANUELL: vor dem ersten Einstellen etsy.com/legal/creativity und die Hilfeseite zur KI-Angabe selbst lesen.]
