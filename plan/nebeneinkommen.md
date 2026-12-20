@@ -153,6 +153,39 @@ Stand: 7. Dezember 2026. Ausgewertet wurden 30 Screenshots von Instagram-Beiträ
 
 **Fehlt noch:** Vom Beitrag „3 AI prompts that find you money“ (danmartell) ist nur der Titel zu sehen, die Prompts selbst nicht. Wenn du die übrigen Folien als Screenshot schickst, kommen sie dazu.
 
+## Instagram-Auswertung vom 10. Dezember 2026
+
+Ausgewertet wurden 12 Screenshots: ein englisches Karussell „Etsy mit Claude“ (5 Schritte), ein deutsches Karussell über ein „zweites Standbein mit KI“, eine ADHS-Liste „Bemerken → Beheben“ und ein Schaubild zur Architektur von KI-Agenten. Absender werden hier bewusst nicht genannt.
+
+### 9. Etsy mit Claude: Produkt aus Beschwerden
+
+**Der Ablauf** (5 Schritte): 1. Nische wählen, die schon verkauft (viele Bewertungen, „in 20+ Warenkörben“), und zwar eng: „Notion-Vorlagen“ ist ein Kampf, „Notion-Redaktionsplan für Immobilienmakler“ ist eine Nische. 2. Claude in Chrome liest die 20 meistverkauften Angebote und ihre Bewertungen mit 1 bis 3 Sternen und gruppiert die Beschwerden in Themen. 3. Claude baut daraus eine Vorlage, eine Beispielsammlung oder ein Prompt-Paket, das die 3 häufigsten Beschwerden löst. 4. Claude schreibt Titel, Tags und Beschreibung; im Formular „von mir gestaltet“ wählen und eine Zeile zur KI-Nutzung ergänzen. 5. Aus den echten Beschwerden 10 Kurzvideo-Skripte machen, Kommentar-Stichwort, automatische Direktnachricht mit Link.
+
+**Was daran gut ist:** Schritt 2 ist echte Marktforschung. Beschwerden über Bestseller zeigen, was Käufer wollen und nicht bekommen. Die Methode taugt auch für Digistore24, CopeCart oder Gumroad und für die Produktidee aus Woche 3 bis 6 des Fahrplans. Die Prompts dazu stehen in [prompts-einkommen.md](prompts-einkommen.md) (E.7 bis E.11).
+
+**Was du realistisch wissen musst:**
+- **„15.000 $ im Monat“ ist unbelegt.** Der Beitrag zeigt keinen Umsatznachweis. Die gezeigten Bestseller kosten meist 4 bis 20 $. Bei 10 € pro Verkauf wären 300 € im Monat schon 30 Verkäufe, ein realistisches Ziel für das erste Jahr, wenn die Nische stimmt.
+- **Der Markt ist voll.** Digitale Vorlagen sind seit Jahren eine der beliebtesten Etsy-Kategorien, und Anleitungen wie diese bringen jeden Monat neue Verkäufer mit KI-Produkten. Neue Shops ohne Bewertungen werden kaum gefunden; die ersten 20 bis 30 Bewertungen sind die eigentliche Hürde. Nur eine wirklich enge Nische hat eine Chance.
+- **Etsys KI-Regeln sind streng und werden strenger.** Seit den Creativity Standards (2024, verschärft 2026) muss KI-Nutzung offen angegeben werden, KI-Ware darf nicht als handgemacht gelten, Angebote ohne menschliche Arbeit werden entfernt. Seit Oktober 2026 sind KI-erzeugte „funktionale Anleitungen“ (Schnittmuster, Rezepte, Anleitungen) ausdrücklich verboten. Ein reines KI-Prompt-Paket oder eine KI-Anleitung kann darunter fallen. Sicherer ist eine selbst gestaltete, selbst getestete Vorlage. [MANUELL: vor dem Einstellen die aktuellen Regeln unter etsy.com/legal/creativity lesen.]
+- **Bewertungen auslesen nur in Maßen.** Claude in Chrome im eigenen Browser, in normalem Tempo, für eigene Recherche. Massenhaftes automatisches Auslesen verbieten Etsys Nutzungsbedingungen. Von Hand kopieren geht immer.
+- **Gebühren:** 0,20 $ pro Einstellung (alle 4 Monate oder nach Verkauf erneut), 6,5 % Transaktionsgebühr, dazu Zahlungsgebühr und je nach Land eine Betriebsgebühr. Offsite Ads kosten 12 bis 15 % auf zugeordnete Verkäufe. Bei 10 € Preis bleiben grob 8,50 bis 9 € (geschätzt).
+- **Deutschland:** Wer regelmäßig verkauft, braucht ein Gewerbe; Etsy meldet Verkäufer ab 30 Verkäufen oder 2.000 € im Jahr ans Finanzamt (DAC7). Im Shop braucht es Impressum und Widerrufsbelehrung; bei digitalen Dateien muss der Käufer dem sofortigen Download zustimmen, damit das Widerrufsrecht erlischt.
+
+**Empfehlung:** Etsy als **zusätzlichen Verkaufsort** für dasselbe Produkt nutzen, nicht als neuen Hauptweg. Etsy bringt Suchbesucher, die du auf Digistore24 nicht hast. Erst testen, wenn das erste Produkt steht (ab Woche 6).
+
+### 10. „Zweites Standbein mit KI“: nur das Muster
+
+Das deutsche Karussell (6 Folien) nennt keine einzige konkrete Möglichkeit. Es baut nur Spannung auf („Zeitfenster“, „die breite Masse kennt es noch kaum“, „keine Vorkenntnisse nötig“) und endet mit „Kommentiere ‚Ready‘, dann schicke ich dir die Anleitung“. Das ist reine Lead-Generierung; der Inhalt kommt vermutlich erst in der Direktnachricht oder im Verkaufsgespräch.
+
+Was du daraus lernen kannst, für eigene Beiträge von „Eine Aufgabe“:
+- **Aufbau, der funktioniert:** ruhiger Text auf schlichtem Hintergrund, eine Aussage pro Folie, Spannungsbogen, am Ende ein Stichwort.
+- **Was du besser machst:** im Beitrag selbst schon echten Nutzen zeigen (einen Schritt, einen Prompt, ein Beispiel) und das Stichwort nur für das ausführliche Geschenk nutzen. Keine Sätze wie „keine Vorkenntnisse nötig“ oder „nebenbei“, wenn das nicht stimmt; das passt nicht zur Regel „kein Einkommensversprechen“.
+
+### 11. Optional, ohne direkten Bezug zum Einkommen
+
+- **ADHS-Liste „Bemerken → Beheben“** (10 Alltagsprobleme mit einfacher Abhilfe, z. B. 10-Minuten-Wecker und Handy außer Reichweite, „eine Sache, ein Tab“, 5 Minuten anfangen und dann entscheiden, Gedanken sofort aufschreiben). Für den Plan nur als Arbeitshilfe nützlich. Punkt 3 („Wähle EINE Sache“) passt zum Gedanken hinter „Eine Aufgabe“ und könnte ein Beitragsthema sein, dann aber ohne Gesundheitsversprechen.
+- **Schaubild „Architektur von KI-Agenten“** (Sprachmodell, Planung, Gedächtnis, Werkzeuge und Protokolle wie MCP, Wissensabruf, Prüfung und menschliche Freigabe, Betrieb). Gute Übersicht der Fachbegriffe. Der [Assistent](../assistent/README.md) deckt die Teile ab, die du brauchst: Claude als Modell, Datenablage als Gedächtnis, Werkzeuge über MCP, deine Freigabe vor heiklen Schritten. Kubernetes, Vektordatenbanken und Beobachtungs-Werkzeuge braucht ein persönlicher Bot nicht.
+
 ## Quellen (abgerufen am 7. Dezember 2026)
 
 - Digistore24 Preise: https://www.digistore24.com/de/preise/
@@ -170,3 +203,6 @@ Stand: 7. Dezember 2026. Ausgewertet wurden 30 Screenshots von Instagram-Beiträ
 - Geplante Aufgaben in Claude Code: https://code.claude.com/docs/en/scheduled-tasks
 - Nemotron 3 Ultra (Gratis-Variante): https://openrouter.ai/models/nvidia/nemotron-3-ultra-550b-a55b:free und https://opencode.ai/data/nvidia/nemotron-3-ultra
 - Nano Banana (Gemini-Bildmodell): https://openrouter.ai/models/google/gemini-2.5-flash-image
+- Etsy Creativity Standards: https://www.etsy.com/legal/creativity
+- Etsy KI-Regeln Oktober 2026 (abgerufen 10.12.2026): https://digitalcommerce360.com/2026/10/26/etsy-ai-policy
+- Etsy Gebühren 2026 (abgerufen 10.12.2026): https://help.etsy.com/hc/de/articles/360035902374-Grundlegendes-zu-Etsy-Geb%C3%BChren
